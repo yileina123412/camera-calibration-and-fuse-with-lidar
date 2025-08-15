@@ -1,0 +1,2 @@
+HIKROBOT-MVS-CAMERA-ROS
+-DCATKIN_DEVEL_PREFIX=/home/furina/camera/ws_hikrobot_camera/devel -DCMAKE_INSTALL_PREFIX=/home/furina/camera/ws_hikrobot_camera/install -G Unix Makefiles

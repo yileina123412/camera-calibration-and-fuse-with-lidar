@@ -1,0 +1,8 @@
+prefix=/home/furina/camera/correspondences/install
+
+Name: cam_l_correspondences
+Description: Description of cam_l_correspondences
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

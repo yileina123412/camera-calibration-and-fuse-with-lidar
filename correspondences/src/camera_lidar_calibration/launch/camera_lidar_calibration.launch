@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- 参数文件路径 -->
+    <arg name="config_file" default="$(find camera_lidar_calibration)/config/calibration_params.yaml"/>
+    
+    <!-- 是否启动rviz -->
+    <arg name="rviz" default="true"/>
+    
+    <!-- 是否启动rqt_reconfigure -->
+    <arg name="rqt_reconfigure" default="true"/>
+    
+    <!-- 加载参数文件 -->
+    <rosparam file="$(arg config_file)" command="load"/>
+    
+    <!-- 启动标定节点 -->
+    <node name="camera_lidar_calibration" pkg="camera_lidar_calibration" type="camera_lidar_calibration_node" output="screen">
+        <!-- 可以在这里覆盖特定参数 -->
+        <!-- <param name="camera_topic" value="/your_camera_topic"/> -->
+        <!-- <param name="lidar_topic" value="/your_lidar_topic"/> -->
+    </node>
+    
+    <!-- 启动rviz (可选) -->
+    <node if="$(arg rviz)" name="rviz" pkg="rviz" type="rviz" 
+          args="-d $(find camera_lidar_calibration)/rviz/calibration.rviz" output="screen"/>
+    
+    <!-- 启动rqt_reconfigure GUI (可选) -->
+    <node if="$(arg rqt_reconfigure)" name="rqt_reconfigure" pkg="rqt_reconfigure" type="rqt_reconfigure" output="screen"/>
+    
+</launch>

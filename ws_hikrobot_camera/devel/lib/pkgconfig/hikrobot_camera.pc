@@ -1,0 +1,8 @@
+prefix=/home/furina/camera/ws_hikrobot_camera/devel
+
+Name: hikrobot_camera
+Description: Description of hikrobot_camera
+Version: 0.0.0
+Cflags: -I/home/furina/camera/ws_hikrobot_camera/src/HIKROBOT-MVS-CAMERA-ROS/include -I/home/furina/Hikvision/SDK/MVS-3.0.1_x86_64_20241128/MVS/include
+Libs: -L${prefix}/lib 
+Requires: 

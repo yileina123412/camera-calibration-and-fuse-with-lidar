@@ -1,0 +1,41 @@
+# 相机雷达标定参数配置文件
+
+# 话题配置
+camera_topic: "/hikrobot_camera/rgb"
+lidar_topic: "/livox/lidar"
+
+# 坐标系配置
+camera_frame: "hikrobot_camera"
+lidar_frame: "livox_frame"
+output_frame: "camera_lidar_calibrated"
+
+# 是否从camera_info话题自动获取相机参数（推荐设为true）
+use_camera_info: false
+
+# 初始标定参数 (通过手工测量获得的初值)
+initial_tx: 0.15    # X方向平移 (米) - 雷达相对相机的位置
+initial_ty: -0.02   # Y方向平移 (米)
+initial_tz: 0.08    # Z方向平移 (米)
+initial_rx: 0.0     # X轴旋转 (度) - Roll
+initial_ry: 2.0     # Y轴旋转 (度) - Pitch  
+initial_rz: -1.5    # Z轴旋转 (度) - Yaw
+
+# 相机内参矩阵 (3x3) - 需要根据实际相机标定结果填写
+camera_matrix: [13635.246823, 0.0, 1426.428314,
+                0.0, 13271.199670, 1697.949398,
+                0.0, 0.0, 1.0]
+
+# 相机畸变系数 (k1, k2, p1, p2, k3) - 需要根据实际相机标定结果填写
+distortion_coefficients: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+# 图像尺寸
+image_width: 3072
+image_height: 2048
+
+# Dynamic Reconfigure 初始参数
+tx: -0.4
+ty: 0.5
+tz: 18.0
+rx: 0.0
+ry: 88.0
+rz: -89.0

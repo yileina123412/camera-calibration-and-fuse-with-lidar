@@ -1,0 +1,12 @@
+\subsubsection usage Usage
+\verbatim
+<node name="camera_lidar_calibration" pkg="camera_lidar_calibration" type="camera_lidar_calibration">
+  <param name="tx" type="double" value="0.0" />
+  <param name="ty" type="double" value="0.0" />
+  <param name="tz" type="double" value="0.0" />
+  <param name="rx" type="double" value="0.0" />
+  <param name="ry" type="double" value="0.0" />
+  <param name="rz" type="double" value="0.0" />
+</node>
+\endverbatim
+

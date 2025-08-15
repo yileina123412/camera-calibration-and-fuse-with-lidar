@@ -1,0 +1,2 @@
+cam_l_correspondences:camera_lidar_calibration:camera_lidar_correspondences
+-DCATKIN_DEVEL_PREFIX=/home/furina/camera/correspondences/devel -DCMAKE_INSTALL_PREFIX=/home/furina/camera/correspondences/install -G Unix Makefiles

@@ -1,0 +1,11 @@
+\subsubsection parameters ROS parameters
+
+Reads and maintains the following parameters on the ROS server
+
+- \b "~tx" : \b [double] Translation X (meters) min: -50.0, default: 0.0, max: 50.0
+- \b "~ty" : \b [double] Translation Y (meters) min: -50.0, default: 0.0, max: 50.0
+- \b "~tz" : \b [double] Translation Z (meters) min: -50.0, default: 0.0, max: 50.0
+- \b "~rx" : \b [double] Rotation X (degrees) min: -180.0, default: 0.0, max: 180.0
+- \b "~ry" : \b [double] Rotation Y (degrees) min: -180.0, default: 0.0, max: 180.0
+- \b "~rz" : \b [double] Rotation Z (degrees) min: -180.0, default: 0.0, max: 180.0
+
